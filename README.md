@@ -39,6 +39,8 @@ I am an Informatics Engineering student specializing in Software Engineering, ba
 
 ---
 
-<p align="center">
-  <img src="https://readme-typing-svg.herokuapp.com?font=Fira+Code&pause=1000&color=36BCF7&center=true&vCenter=true&width=500&lines=Afy's Lab" alt="Afy"s Lab" />
-</p>
+<div align="center">
+  <a href="https://github.com/afifaqb-code">
+    <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=22&pause=1000&color=58A6FF&center=true&vCenter=true&width=435&lines=Welcome+to+Afy's+Laboratory;System+Logic+%26+Business+Operations;Robotics%2C+IoT+%26+Backend+Engineering" alt="Afy's Laboratory" />
+  </a>
+</div>
