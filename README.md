@@ -2,7 +2,7 @@
 
 **Informatics Engineering Student (Software Engineering) | System Logic, Business Operations & Robotics/IoT**
 
-I am an Informatics Engineering student specializing in Software Engineering, backed by **3 years of professional experience in purchasing, finance, and business operations**. I focus on structured **system logic**, **backend & web systems**, **IoT/robotics prototypes**, and turning real-world operational workflows into reliable software and documentation[cite: 2, 3].
+I am an Informatics Engineering student specializing in Software Engineering, backed by **3 years of professional experience in purchasing, finance, and business operations**. I focus on structured **system logic**, **backend & web systems**, **IoT/robotics prototypes**, and turning real-world operational workflows into reliable software and documentation.
 
 📖 Lifelong Learner
 
@@ -40,5 +40,5 @@ I am an Informatics Engineering student specializing in Software Engineering, ba
 ---
 
 <p align="center">
-  <img src="https://readme-typing-svg.herokuapp.com?font=Fira+Code&pause=1000&color=36BCF7&center=true&vCenter=true&width=500&lines=Afy's Lab" alt="Typing SVG" />
+  <img src="https://readme-typing-svg.herokuapp.com?font=Fira+Code&pause=1000&color=36BCF7&center=true&vCenter=true&width=500&lines=Afy's Lab" alt="Afy"s Lab" />
 </p>
