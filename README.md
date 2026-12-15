@@ -1,6 +1,8 @@
-### Hello! I'm Afifa 👋
+# Hi, I'm Afifa 👋
 
-Software engineering student focused on solving practical problems. I build things to create a positive impact on the environment and its systems. I value being a positive influence on my surroundings and staying effective through continuous growth.
+**Informatics Engineering Student (Software Engineering) | System Logic, Business Operations & Robotics/IoT**
+
+I am an Informatics Engineering student specializing in Software Engineering, backed by **3 years of professional experience in purchasing, finance, and business operations**. I focus on structured **system logic**, **backend & web systems**, **IoT/robotics prototypes**, and turning real-world operational workflows into reliable software and documentation[cite: 2, 3].
 
 📖 Lifelong Learner
 
@@ -22,21 +24,21 @@ Software engineering student focused on solving practical problems. I build thin
 ---
 
 ### 📱 Connect with me
-<a href="https://www.linkedin.com/in/afifaqb" target="_blank">
+<a href="https://www.linkedin.com/in/affiifffa" target="_blank">
   <img src="https://img.shields.io/badge/linkedin-%230077B5.svg?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn">
 </a>
-<a href="https://www.instagram.com/afifaqb" target="_blank">
+<a href="https://www.instagram.com/affiifffa" target="_blank">
   <img src="https://img.shields.io/badge/instagram-%23E4405F.svg?style=for-the-badge&logo=instagram&logoColor=white" alt="Instagram">
 </a>
-<a href="https://www.tiktok.com/@afifaqb" target="_blank">
+<a href="https://www.tiktok.com/@affiifffa" target="_blank">
   <img src="https://img.shields.io/badge/TikTok-%23000000.svg?style=for-the-badge&logo=tiktok&logoColor=white" alt="TikTok">
 </a>
-<a href="https://www.youtube.com/@afifaqb" target="_blank">
+<a href="https://www.youtube.com/@affiifffa" target="_blank">
   <img src="https://img.shields.io/badge/YouTube-%23FF0000.svg?style=for-the-badge&logo=youtube&logoColor=white" alt="YouTube">
 </a>
 
 ---
 
 <p align="center">
-  <img src="https://readme-typing-svg.herokuapp.com?font=Fira+Code&pause=1000&color=36BCF7&center=true&vCenter=true&width=500&lines=Afifa's+Laboratory" alt="Typing SVG" />
+  <img src="https://readme-typing-svg.herokuapp.com?font=Fira+Code&pause=1000&color=36BCF7&center=true&vCenter=true&width=500&lines=Afy's Lab" alt="Typing SVG" />
 </p>
